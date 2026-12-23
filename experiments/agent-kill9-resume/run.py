@@ -12,7 +12,9 @@ OPENCODE = str(ROOT / "node_modules/.bin/opencode")
 PY = os.environ.get("OPENHANDS_PYTHON", "python3")
 CONV = "00000000-0000-0000-0000-000000000001"
 WINDOW, GOAL = int(os.environ.get("WINDOW", 128000)), os.environ.get("GOAL", "go GOAL_MARKER")  # 文脈の上限 (トークン) と最初の指示
-IDLE, LIMIT = 10, 20  # 放置して待つ秒数、再開操作の上限秒数
+REAL = os.environ.get("REAL_MODEL")  # 本物のモデル名。指定すると模擬LLMの代わりに relay-llm.mjs を置く
+IDLE, LIMIT = 10, 60 if REAL else 20  # 放置して待つ秒数、再開操作の上限秒数
+REAL_GOAL = "Run the following shell command with your shell tool. When it has finished, reply with the single word FINISHED.\n\n{command}"
 
 
 def free_port():
@@ -32,6 +34,9 @@ class Trial:
             "HOME": str(self.dir / "home"), "MOCK_KEY": "x", "WINDOW": str(WINDOW), "GOAL": GOAL, "OPENCODE_SERVER_PASSWORD": "pw", "TMPDIR": str(self.dir),
             "OPENHANDS_SUPPRESS_BANNER": "1", "OH_CONVERSATIONS_PATH": str(self.dir / "conversations"),
             "OH_SECRET_KEY": "agent-kill9-resume-test-key", "LITELLM_LOCAL_MODEL_COST_MAP": "true", "OH_ENABLE_VSCODE": "false", "OH_ENABLE_VNC": "false", "NO_PROXY": "127.0.0.1,localhost"}
+        if REAL:
+            command = f"echo start >> {self.dir}/effect.log; sleep {5 if scene == 'tool' else 0.1}; echo end >> {self.dir}/effect.log; echo RESULT_OK"
+            self.env |= {"REAL_MODEL": REAL, "AUTH_HOME": os.environ["HOME"], "GOAL": REAL_GOAL.format(command=command)}
         self.children = []
 
     def spawn(self, args, name):
@@ -195,7 +200,7 @@ AGENTS = {"pi": Driver, "pi-durable": Driver, "opencode-serve": OpenCode, "openc
 
 def trial(agent, scene, n, out):
     t = AGENTS[agent](agent, scene, n, out)
-    mock = subprocess.Popen(["node", str(ROOT / "mock-llm.mjs"), str(t.port), str(t.dir), scene])
+    mock = subprocess.Popen(["node", str(ROOT / ("relay-llm.mjs" if REAL else "mock-llm.mjs")), str(t.port), str(t.dir), scene], env=os.environ | {"MODEL": REAL or ""})
     row = {"agent": agent, "scene": scene, "trial": n}
     try:
         time.sleep(0.5)
@@ -224,6 +229,10 @@ def trial(agent, scene, n, out):
                 "roles_first_request": after[0]["roles"] if after else None, "tool_results": after[-1]["results"] if after else None}
         if hasattr(t, "status"):
             row["status_after_open"] = t.status
+        if REAL:  # 再開後にモデルが頼んだコマンドと返答、使用量
+            replies = [e for e in t.events() if e["event"] == "reply" and e["t"] >= killed]
+            row |= {"model": REAL, "calls_after_kill": [c["input"] for e in replies for c in e["calls"]], "texts_after_kill": [e["text"] for e in replies if e["text"]],
+                    "usage": [e["usage"] for e in t.events() if e["event"] == "reply"]}
     except Exception as e:  # 失敗した試行も結果に残す
         row["error"] = repr(e)
     finally:
