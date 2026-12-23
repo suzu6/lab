@@ -1,0 +1,28 @@
+{
+ "version": "2.6.7",
+ "context": 60000,
+ "output": 4096,
+ "input": null,
+ "compaction": null,
+ "chars": [
+  30000,
+  30000,
+  30000
+ ],
+ "summary": 1600,
+ "hard": null,
+ "textOnly": false,
+ "end": "exit 0",
+ "sec": 5.2,
+ "requests": 7,
+ "summaries": 1,
+ "reads": 3,
+ "repeats": 0,
+ "writes": 1,
+ "overflow": 0,
+ "final": 1,
+ "prompt_tokens": 125636,
+ "max_main": 30032,
+ "written": true,
+ "outcome": "completed"
+}

@@ -1,0 +1,63 @@
+{
+ "test": "text",
+ "version": "1.18.33",
+ "observed": null,
+ "hist": [
+  {
+   "version": "1.18.33",
+   "context": 8000,
+   "output": 8000,
+   "input": null,
+   "compaction": null,
+   "chars": [
+    30000,
+    30000,
+    30000
+   ],
+   "summary": 1600,
+   "hard": null,
+   "textOnly": true,
+   "end": "stopped by rule",
+   "sec": 14.3,
+   "requests": 51,
+   "summaries": 25,
+   "reads": 0,
+   "repeats": 0,
+   "writes": 0,
+   "overflow": 0,
+   "final": 25,
+   "prompt_tokens": 228269,
+   "max_main": 8025,
+   "written": false,
+   "outcome": "loop"
+  },
+  {
+   "version": "1.18.33",
+   "context": 200000,
+   "output": 8000,
+   "input": null,
+   "compaction": null,
+   "chars": [
+    30000,
+    30000,
+    30000
+   ],
+   "summary": 1600,
+   "hard": null,
+   "textOnly": true,
+   "end": "exit 0",
+   "sec": 7.4,
+   "requests": 2,
+   "summaries": 0,
+   "reads": 0,
+   "repeats": 0,
+   "writes": 0,
+   "overflow": 0,
+   "final": 1,
+   "prompt_tokens": 7597,
+   "max_main": 7597,
+   "written": false,
+   "outcome": "completed"
+  }
+ ]
+}

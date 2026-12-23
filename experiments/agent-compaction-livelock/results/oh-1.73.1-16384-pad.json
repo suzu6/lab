@@ -1,0 +1,31 @@
+{
+ "version": "1.73.1",
+ "window": 16384,
+ "chars": [
+  14000,
+  14000,
+  14000,
+  14000
+ ],
+ "summary": 1600,
+ "pad": 100000,
+ "end": "exit 0",
+ "sec": 49.1,
+ "requests": 500,
+ "summaries": 125,
+ "reads": 375,
+ "repeats": 372,
+ "writes": 0,
+ "overflow": 0,
+ "final": 0,
+ "prompt_tokens": 4406410,
+ "max_main": 15162,
+ "written": false,
+ "outcome": "loop",
+ "log": [
+  "STATUS ConversationExecutionStatus.ERROR",
+  "EVENTS {'SystemPromptEvent': 1, 'MessageEvent': 1, 'Condensation': 125, 'ActionEvent': 375, 'ObservationEvent': 375, 'ConversationErrorEvent': 1}",
+  "LAST ObservationEvent ObservationEvent (environment)",
+  "LAST ConversationErrorEvent ConversationErrorEvent (environment)"
+ ]
+}

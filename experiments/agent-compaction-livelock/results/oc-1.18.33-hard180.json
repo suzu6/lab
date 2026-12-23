@@ -1,0 +1,28 @@
+{
+ "version": "1.18.33",
+ "context": 30000,
+ "output": 4096,
+ "input": null,
+ "compaction": null,
+ "chars": [
+  30000,
+  30000,
+  30000
+ ],
+ "summary": 1600,
+ "hard": 30000,
+ "textOnly": false,
+ "end": "time limit",
+ "sec": 180.2,
+ "requests": 152,
+ "summaries": 30,
+ "reads": 91,
+ "repeats": 88,
+ "writes": 0,
+ "overflow": 30,
+ "final": 0,
+ "prompt_tokens": 2483200,
+ "max_main": 23893,
+ "written": false,
+ "outcome": "loop"
+}

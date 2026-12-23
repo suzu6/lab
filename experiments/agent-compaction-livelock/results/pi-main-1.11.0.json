@@ -1,0 +1,25 @@
+{
+ "version": "1.11.0",
+ "window": 40000,
+ "reserve": 16384,
+ "keep": 20000,
+ "chars": [
+  32070,
+  32070,
+  32070
+ ],
+ "summary": 1600,
+ "end": "time limit",
+ "sec": 180.1,
+ "requests": 9496,
+ "summaries": 4747,
+ "reads": 4749,
+ "repeats": 4746,
+ "writes": 0,
+ "overflow": 0,
+ "final": 0,
+ "prompt_tokens": 90824526,
+ "max_main": 17792,
+ "written": false,
+ "outcome": "loop"
+}
