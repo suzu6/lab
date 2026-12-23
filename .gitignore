@@ -1,0 +1,16 @@
+node_modules/
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.venv/
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+target/
+experiments/*/scratch/
+*.traj
+*.ckpt
+*.safetensors
