@@ -1,0 +1,35 @@
+{
+ "test": "hard",
+ "version": "1.18.33",
+ "observed": null,
+ "hist": [
+  {
+   "version": "1.18.33",
+   "context": 30000,
+   "output": 4096,
+   "input": null,
+   "compaction": null,
+   "chars": [
+    30000,
+    30000,
+    30000
+   ],
+   "summary": 1600,
+   "hard": 30000,
+   "textOnly": false,
+   "end": "time limit",
+   "sec": 25.1,
+   "requests": 54,
+   "summaries": 10,
+   "reads": 33,
+   "repeats": 30,
+   "writes": 0,
+   "overflow": 10,
+   "final": 0,
+   "prompt_tokens": 871213,
+   "max_main": 23893,
+   "written": false,
+   "outcome": "loop"
+  }
+ ]
+}

@@ -1,0 +1,1090 @@
+[
+ {
+  "agent": "pi",
+  "scene": "compacting",
+  "trial": 1,
+  "steps": 45,
+  "steps_at_kill": 27,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    114099,
+    27
+   ],
+   [
+    "compaction",
+    14981,
+    24
+   ],
+   [
+    "work",
+    18121,
+    28
+   ],
+   [
+    "work",
+    22297,
+    29
+   ],
+   [
+    "work",
+    26474,
+    30
+   ],
+   [
+    "work",
+    30651,
+    31
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "pi",
+  "scene": "compacted",
+  "trial": 1,
+  "steps": 45,
+  "steps_at_kill": 27,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    18118,
+    27
+   ],
+   [
+    "work",
+    22295,
+    28
+   ],
+   [
+    "work",
+    26471,
+    29
+   ],
+   [
+    "work",
+    30647,
+    30
+   ],
+   [
+    "work",
+    34823,
+    31
+   ],
+   [
+    "work",
+    39000,
+    32
+   ]
+  ],
+  "compactions": 1,
+  "compactions_after_kill": 0
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "compacting",
+  "trial": 1,
+  "steps": 45,
+  "steps_at_kill": 34,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [
+   34
+  ],
+  "requests_after_kill": [
+   [
+    "compaction",
+    9614,
+    15
+   ],
+   [
+    "work",
+    42786,
+    33
+   ],
+   [
+    "work",
+    46966,
+    34
+   ],
+   [
+    "work",
+    51147,
+    35
+   ],
+   [
+    "work",
+    55328,
+    36
+   ],
+   [
+    "work",
+    59509,
+    37
+   ]
+  ],
+  "compactions": 4,
+  "compactions_after_kill": 2
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "compacted",
+  "trial": 1,
+  "steps": 45,
+  "steps_at_kill": 20,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    21723,
+    20
+   ],
+   [
+    "work",
+    25904,
+    21
+   ],
+   [
+    "work",
+    30084,
+    22
+   ],
+   [
+    "work",
+    34264,
+    23
+   ],
+   [
+    "work",
+    38444,
+    24
+   ],
+   [
+    "work",
+    42625,
+    25
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "compacting",
+  "trial": 1,
+  "steps": 45,
+  "steps_at_kill": 22,
+  "resumed_by": "message",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    98625,
+    22
+   ],
+   [
+    "compaction",
+    95131,
+    21
+   ],
+   [
+    "work",
+    102814,
+    23
+   ],
+   [
+    "work",
+    107003,
+    24
+   ],
+   [
+    "work",
+    8334,
+    25
+   ],
+   [
+    "work",
+    12523,
+    26
+   ]
+  ],
+  "compactions": 3,
+  "compactions_after_kill": 2
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "compacted",
+  "trial": 1,
+  "steps": 45,
+  "steps_at_kill": 25,
+  "resumed_by": "message",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    12196,
+    25
+   ],
+   [
+    "work",
+    16385,
+    26
+   ],
+   [
+    "work",
+    20573,
+    27
+   ],
+   [
+    "work",
+    24762,
+    28
+   ],
+   [
+    "work",
+    28950,
+    29
+   ],
+   [
+    "work",
+    33139,
+    30
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "opencode-service",
+  "scene": "compacting",
+  "trial": 1,
+  "steps": 45,
+  "steps_at_kill": 22,
+  "resumed_by": "open",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [
+   23
+  ],
+  "requests_after_kill": [
+   [
+    "work",
+    98844,
+    22
+   ],
+   [
+    "compaction",
+    95153,
+    21
+   ],
+   [
+    "work",
+    103034,
+    23
+   ],
+   [
+    "work",
+    107224,
+    24
+   ],
+   [
+    "work",
+    8488,
+    25
+   ],
+   [
+    "work",
+    12678,
+    26
+   ]
+  ],
+  "compactions": 3,
+  "compactions_after_kill": 2
+ },
+ {
+  "agent": "opencode-service",
+  "scene": "compacted",
+  "trial": 1,
+  "steps": 45,
+  "steps_at_kill": 25,
+  "resumed_by": "open",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    12236,
+    25
+   ],
+   [
+    "work",
+    16426,
+    26
+   ],
+   [
+    "work",
+    20615,
+    27
+   ],
+   [
+    "work",
+    24805,
+    28
+   ],
+   [
+    "work",
+    28994,
+    29
+   ],
+   [
+    "work",
+    33184,
+    30
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "openhands-sdk",
+  "scene": "compacting",
+  "trial": 1,
+  "steps": 135,
+  "steps_at_kill": 120,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 135,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "compaction",
+    10959,
+    63
+   ],
+   [
+    "work",
+    31722,
+    120
+   ],
+   [
+    "work",
+    32179,
+    121
+   ],
+   [
+    "work",
+    32636,
+    122
+   ],
+   [
+    "work",
+    33093,
+    123
+   ],
+   [
+    "work",
+    33551,
+    124
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "openhands-sdk",
+  "scene": "compacted",
+  "trial": 1,
+  "steps": 135,
+  "steps_at_kill": 120,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 135,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    31678,
+    120
+   ],
+   [
+    "work",
+    32135,
+    121
+   ],
+   [
+    "work",
+    32591,
+    122
+   ],
+   [
+    "work",
+    33048,
+    123
+   ],
+   [
+    "work",
+    33504,
+    124
+   ],
+   [
+    "work",
+    33961,
+    125
+   ]
+  ],
+  "compactions": 1,
+  "compactions_after_kill": 0
+ },
+ {
+  "agent": "openhands-server",
+  "scene": "compacting",
+  "trial": 1,
+  "steps": 135,
+  "steps_at_kill": 120,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 135,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "compaction",
+    10959,
+    63
+   ],
+   [
+    "work",
+    31852,
+    120
+   ],
+   [
+    "work",
+    32312,
+    121
+   ],
+   [
+    "work",
+    32771,
+    122
+   ],
+   [
+    "work",
+    33231,
+    123
+   ],
+   [
+    "work",
+    33690,
+    124
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "openhands-server",
+  "scene": "compacted",
+  "trial": 1,
+  "steps": 135,
+  "steps_at_kill": 120,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 135,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    31809,
+    120
+   ],
+   [
+    "work",
+    32267,
+    121
+   ],
+   [
+    "work",
+    32726,
+    122
+   ],
+   [
+    "work",
+    33185,
+    123
+   ],
+   [
+    "work",
+    33644,
+    124
+   ],
+   [
+    "work",
+    34102,
+    125
+   ]
+  ],
+  "compactions": 1,
+  "compactions_after_kill": 0
+ },
+ {
+  "agent": "pi",
+  "scene": "compacting",
+  "trial": 2,
+  "steps": 45,
+  "steps_at_kill": 27,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    114099,
+    27
+   ],
+   [
+    "compaction",
+    14981,
+    24
+   ],
+   [
+    "work",
+    18121,
+    28
+   ],
+   [
+    "work",
+    22297,
+    29
+   ],
+   [
+    "work",
+    26474,
+    30
+   ],
+   [
+    "work",
+    30651,
+    31
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "pi",
+  "scene": "compacted",
+  "trial": 2,
+  "steps": 45,
+  "steps_at_kill": 27,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    18118,
+    27
+   ],
+   [
+    "work",
+    22295,
+    28
+   ],
+   [
+    "work",
+    26471,
+    29
+   ],
+   [
+    "work",
+    30647,
+    30
+   ],
+   [
+    "work",
+    34823,
+    31
+   ],
+   [
+    "work",
+    39000,
+    32
+   ]
+  ],
+  "compactions": 1,
+  "compactions_after_kill": 0
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "compacting",
+  "trial": 2,
+  "steps": 45,
+  "steps_at_kill": 33,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [
+   33
+  ],
+  "requests_after_kill": [
+   [
+    "compaction",
+    9614,
+    15
+   ],
+   [
+    "work",
+    38605,
+    32
+   ],
+   [
+    "work",
+    42786,
+    33
+   ],
+   [
+    "work",
+    46966,
+    34
+   ],
+   [
+    "work",
+    51147,
+    35
+   ],
+   [
+    "work",
+    55328,
+    36
+   ]
+  ],
+  "compactions": 4,
+  "compactions_after_kill": 2
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "compacted",
+  "trial": 2,
+  "steps": 45,
+  "steps_at_kill": 20,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    21723,
+    20
+   ],
+   [
+    "work",
+    25904,
+    21
+   ],
+   [
+    "work",
+    30084,
+    22
+   ],
+   [
+    "work",
+    34264,
+    23
+   ],
+   [
+    "work",
+    38444,
+    24
+   ],
+   [
+    "work",
+    42625,
+    25
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "compacting",
+  "trial": 2,
+  "steps": 45,
+  "steps_at_kill": 22,
+  "resumed_by": "message",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [
+   23
+  ],
+  "requests_after_kill": [
+   [
+    "work",
+    98794,
+    22
+   ],
+   [
+    "compaction",
+    95131,
+    21
+   ],
+   [
+    "work",
+    102983,
+    23
+   ],
+   [
+    "work",
+    107172,
+    24
+   ],
+   [
+    "work",
+    8452,
+    25
+   ],
+   [
+    "work",
+    12641,
+    26
+   ]
+  ],
+  "compactions": 3,
+  "compactions_after_kill": 2
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "compacted",
+  "trial": 2,
+  "steps": 45,
+  "steps_at_kill": 25,
+  "resumed_by": "message",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    12196,
+    25
+   ],
+   [
+    "work",
+    16385,
+    26
+   ],
+   [
+    "work",
+    20573,
+    27
+   ],
+   [
+    "work",
+    24762,
+    28
+   ],
+   [
+    "work",
+    28950,
+    29
+   ],
+   [
+    "work",
+    33139,
+    30
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "opencode-service",
+  "scene": "compacting",
+  "trial": 2,
+  "steps": 45,
+  "steps_at_kill": 22,
+  "resumed_by": "open",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    98640,
+    22
+   ],
+   [
+    "work",
+    98675,
+    22
+   ],
+   [
+    "compaction",
+    95153,
+    21
+   ],
+   [
+    "work",
+    102865,
+    23
+   ],
+   [
+    "work",
+    107055,
+    24
+   ],
+   [
+    "work",
+    8368,
+    25
+   ]
+  ],
+  "compactions": 3,
+  "compactions_after_kill": 2
+ },
+ {
+  "agent": "opencode-service",
+  "scene": "compacted",
+  "trial": 2,
+  "steps": 45,
+  "steps_at_kill": 25,
+  "resumed_by": "open",
+  "finished": true,
+  "steps_done": 45,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    12236,
+    25
+   ],
+   [
+    "work",
+    16426,
+    26
+   ],
+   [
+    "work",
+    20615,
+    27
+   ],
+   [
+    "work",
+    24805,
+    28
+   ],
+   [
+    "work",
+    28994,
+    29
+   ],
+   [
+    "work",
+    33184,
+    30
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "openhands-sdk",
+  "scene": "compacting",
+  "trial": 2,
+  "steps": 135,
+  "steps_at_kill": 120,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 135,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "compaction",
+    10959,
+    63
+   ],
+   [
+    "work",
+    31722,
+    120
+   ],
+   [
+    "work",
+    32179,
+    121
+   ],
+   [
+    "work",
+    32636,
+    122
+   ],
+   [
+    "work",
+    33093,
+    123
+   ],
+   [
+    "work",
+    33551,
+    124
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "openhands-sdk",
+  "scene": "compacted",
+  "trial": 2,
+  "steps": 135,
+  "steps_at_kill": 120,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 135,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    31678,
+    120
+   ],
+   [
+    "work",
+    32135,
+    121
+   ],
+   [
+    "work",
+    32591,
+    122
+   ],
+   [
+    "work",
+    33048,
+    123
+   ],
+   [
+    "work",
+    33504,
+    124
+   ],
+   [
+    "work",
+    33961,
+    125
+   ]
+  ],
+  "compactions": 1,
+  "compactions_after_kill": 0
+ },
+ {
+  "agent": "openhands-server",
+  "scene": "compacting",
+  "trial": 2,
+  "steps": 135,
+  "steps_at_kill": 120,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 135,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "compaction",
+    10959,
+    63
+   ],
+   [
+    "work",
+    31852,
+    120
+   ],
+   [
+    "work",
+    32312,
+    121
+   ],
+   [
+    "work",
+    32771,
+    122
+   ],
+   [
+    "work",
+    33231,
+    123
+   ],
+   [
+    "work",
+    33690,
+    124
+   ]
+  ],
+  "compactions": 2,
+  "compactions_after_kill": 1
+ },
+ {
+  "agent": "openhands-server",
+  "scene": "compacted",
+  "trial": 2,
+  "steps": 135,
+  "steps_at_kill": 120,
+  "resumed_by": "resume",
+  "finished": true,
+  "steps_done": 135,
+  "repeated_steps": [],
+  "requests_after_kill": [
+   [
+    "work",
+    31809,
+    120
+   ],
+   [
+    "work",
+    32267,
+    121
+   ],
+   [
+    "work",
+    32726,
+    122
+   ],
+   [
+    "work",
+    33185,
+    123
+   ],
+   [
+    "work",
+    33644,
+    124
+   ],
+   [
+    "work",
+    34102,
+    125
+   ]
+  ],
+  "compactions": 1,
+  "compactions_after_kill": 0
+ }
+]

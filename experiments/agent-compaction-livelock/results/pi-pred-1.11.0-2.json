@@ -1,0 +1,366 @@
+[
+ {
+  "window": 17955,
+  "reserve": 9915,
+  "keep": 15081,
+  "chars": [
+   12000,
+   11560
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 32107,
+  "reserve": 11056,
+  "keep": 29790,
+  "chars": [
+   22484,
+   19904,
+   8340,
+   16376
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 57463,
+  "reserve": 18271,
+  "keep": 5798,
+  "chars": [
+   30380,
+   41660,
+   35152,
+   38900,
+   23576,
+   8352
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 37522,
+  "reserve": 13183,
+  "keep": 15628,
+  "chars": [
+   30904,
+   33760,
+   40452,
+   16776
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 18848,
+  "reserve": 6844,
+  "keep": 12958,
+  "chars": [
+   17580,
+   27308
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 56271,
+  "reserve": 17054,
+  "keep": 31175,
+  "chars": [
+   39668,
+   42692,
+   17916,
+   35204
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 51562,
+  "reserve": 19645,
+  "keep": 30205,
+  "chars": [
+   29184,
+   29716,
+   35212,
+   16560
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 62302,
+  "reserve": 12205,
+  "keep": 37776,
+  "chars": [
+   40756,
+   22376,
+   38112,
+   24288,
+   38640
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 51054,
+  "reserve": 15892,
+  "keep": 33920,
+  "chars": [
+   35796,
+   36212,
+   28988,
+   43204
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 31575,
+  "reserve": 16664,
+  "keep": 35441,
+  "chars": [
+   27276,
+   16880,
+   23572
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 56145,
+  "reserve": 12010,
+  "keep": 37547,
+  "chars": [
+   42840,
+   39928,
+   39248,
+   32648,
+   26436,
+   19616
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 31722,
+  "reserve": 13411,
+  "keep": 7205,
+  "chars": [
+   10936,
+   28376,
+   6548,
+   18540,
+   12956,
+   9848
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 32154,
+  "reserve": 17991,
+  "keep": 21422,
+  "chars": [
+   12964,
+   40232,
+   14944
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 17086,
+  "reserve": 4930,
+  "keep": 27747,
+  "chars": [
+   9956,
+   33716,
+   8088
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 22385,
+  "reserve": 6093,
+  "keep": 14296,
+  "chars": [
+   30448,
+   22756
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 34904,
+  "reserve": 4068,
+  "keep": 26557,
+  "chars": [
+   6124,
+   31268,
+   8828,
+   22240,
+   15920,
+   8376
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 23861,
+  "reserve": 12007,
+  "keep": 6019,
+  "chars": [
+   24744,
+   28096
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 48205,
+  "reserve": 5531,
+  "keep": 24729,
+  "chars": [
+   8996,
+   23296,
+   32332,
+   16056,
+   36984,
+   20780
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 25423,
+  "reserve": 12491,
+  "keep": 29752,
+  "chars": [
+   35348,
+   14356
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 39102,
+  "reserve": 13929,
+  "keep": 31509,
+  "chars": [
+   15424,
+   28348,
+   22980,
+   23156
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 27957,
+  "reserve": 6796,
+  "keep": 10283,
+  "chars": [
+   15212,
+   9720,
+   22576,
+   8196,
+   14628,
+   16560
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 19298,
+  "reserve": 8204,
+  "keep": 31722,
+  "chars": [
+   20952,
+   29580
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 31341,
+  "reserve": 16297,
+  "keep": 19173,
+  "chars": [
+   11752,
+   21784,
+   12676,
+   12536,
+   7296,
+   17908
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 31380,
+  "reserve": 11436,
+  "keep": 24298,
+  "chars": [
+   40124,
+   36432
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 50861,
+  "reserve": 4349,
+  "keep": 7357,
+  "chars": [
+   19920,
+   19768,
+   34424,
+   33892,
+   39520
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 58299,
+  "reserve": 19739,
+  "keep": 11771,
+  "chars": [
+   17876,
+   12144,
+   37444,
+   29996,
+   7276,
+   40024
+  ],
+  "pred": "completed"
+ },
+ {
+  "window": 26455,
+  "reserve": 5657,
+  "keep": 10882,
+  "chars": [
+   30392,
+   26200,
+   7248,
+   33016
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 40276,
+  "reserve": 19323,
+  "keep": 9016,
+  "chars": [
+   10832,
+   6348,
+   24632,
+   7580,
+   30436,
+   26040
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 40697,
+  "reserve": 15729,
+  "keep": 34357,
+  "chars": [
+   18604,
+   13584,
+   43456,
+   30468,
+   31672
+  ],
+  "pred": "loop"
+ },
+ {
+  "window": 28664,
+  "reserve": 6014,
+  "keep": 9276,
+  "chars": [
+   31888,
+   13976,
+   22656,
+   13980
+  ],
+  "pred": "completed"
+ }
+]

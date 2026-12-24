@@ -1,0 +1,1134 @@
+[
+ {
+  "agent": "pi",
+  "scene": "llm",
+  "trial": 1,
+  "effect_after_kill": [],
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "tool",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "user"
+  ],
+  "tool_results": [
+   "No result provided"
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "after",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "llm",
+  "trial": 1,
+  "effect_after_kill": [],
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "tool",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   "<harness>\n[error] Tool bash was interrupted and may have partially run\n</harness>"
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "after",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "llm",
+  "trial": 1,
+  "effect_after_kill": [],
+  "resumed_by": "message",
+  "effect_after_open": [],
+  "effect_after_resume": [],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "tool",
+  "trial": 1,
+  "effect_after_kill": [
+   "start"
+  ],
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start"
+  ],
+  "effect_after_resume": [
+   "start"
+  ],
+  "effect": [
+   "start"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "user"
+  ],
+  "tool_results": [
+   "{\"error\":{\"type\":\"aborted\",\"message\":\"Tool execution interrupted: shell\"},\"content\":[]}"
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "after",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "opencode-service",
+  "scene": "llm",
+  "trial": 1,
+  "effect_after_kill": [],
+  "resumed_by": "open",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "opencode-service",
+  "scene": "tool",
+  "trial": 1,
+  "effect_after_kill": [
+   "start"
+  ],
+  "resumed_by": "open",
+  "effect_after_open": [
+   "start"
+  ],
+  "effect": [
+   "start"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "user"
+  ],
+  "tool_results": [
+   "{\"error\":{\"type\":\"aborted\",\"message\":\"Tool execution interrupted: shell\"},\"content\":[]}"
+  ]
+ },
+ {
+  "agent": "opencode-service",
+  "scene": "after",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "open",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "openhands-sdk",
+  "scene": "llm",
+  "trial": 1,
+  "effect_after_kill": [],
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "RESULT_OK\n[The command completed with exit code 0.]\n[Current working directory: <dir>]\n[Python interpreter: /usr/local/bin/python]\n[Command finished with exit code 0]"
+    }
+   ]
+  ]
+ },
+ {
+  "agent": "openhands-sdk",
+  "scene": "tool",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end",
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end",
+   "start",
+   "end"
+  ],
+  "starts": 2,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "RESULT_OK\n[The command completed with exit code 0.]\n[Current working directory: <dir>]\n[Python interpreter: /usr/local/bin/python]\n[Command finished with exit code 0]"
+    }
+   ]
+  ]
+ },
+ {
+  "agent": "openhands-sdk",
+  "scene": "after",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "RESULT_OK\n[The command completed with exit code 0.]\n[Current working directory: <dir>]\n[Python interpreter: /usr/local/bin/python]\n[Command finished with exit code 0]"
+    }
+   ]
+  ]
+ },
+ {
+  "agent": "openhands-server",
+  "scene": "llm",
+  "trial": 1,
+  "effect_after_kill": [],
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "RESULT_OK\n[The command completed with exit code 0.]\n[Current working directory: <dir>]\n[Python interpreter: /usr/local/bin/python]\n[Command finished with exit code 0]"
+    }
+   ]
+  ],
+  "status_after_open": "error"
+ },
+ {
+  "agent": "openhands-server",
+  "scene": "tool",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "A restart occurred before the tool result was recorded. This may indicate a fatal memory error or system crash."
+    }
+   ]
+  ],
+  "status_after_open": "error"
+ },
+ {
+  "agent": "openhands-server",
+  "scene": "after",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "RESULT_OK\n[The command completed with exit code 0.]\n[Current working directory: <dir>]\n[Python interpreter: /usr/local/bin/python]\n[Command finished with exit code 0]"
+    }
+   ]
+  ],
+  "status_after_open": "error"
+ },
+ {
+  "agent": "pi",
+  "scene": "llm",
+  "trial": 2,
+  "effect_after_kill": [],
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "tool",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "user"
+  ],
+  "tool_results": [
+   "No result provided"
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "after",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "llm",
+  "trial": 2,
+  "effect_after_kill": [],
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "tool",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   "<harness>\n[error] Tool bash was interrupted and may have partially run\n</harness>"
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "after",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "llm",
+  "trial": 2,
+  "effect_after_kill": [],
+  "resumed_by": "message",
+  "effect_after_open": [],
+  "effect_after_resume": [],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "tool",
+  "trial": 2,
+  "effect_after_kill": [
+   "start"
+  ],
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start"
+  ],
+  "effect_after_resume": [
+   "start"
+  ],
+  "effect": [
+   "start"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "user"
+  ],
+  "tool_results": [
+   "{\"error\":{\"type\":\"aborted\",\"message\":\"Tool execution interrupted: shell\"},\"content\":[]}"
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "after",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "opencode-service",
+  "scene": "llm",
+  "trial": 2,
+  "effect_after_kill": [],
+  "resumed_by": "open",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "opencode-service",
+  "scene": "tool",
+  "trial": 2,
+  "effect_after_kill": [
+   "start"
+  ],
+  "resumed_by": "open",
+  "effect_after_open": [
+   "start"
+  ],
+  "effect": [
+   "start"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "user"
+  ],
+  "tool_results": [
+   "{\"error\":{\"type\":\"aborted\",\"message\":\"Tool execution interrupted: shell\"},\"content\":[]}"
+  ]
+ },
+ {
+  "agent": "opencode-service",
+  "scene": "after",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "open",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ]
+ },
+ {
+  "agent": "openhands-sdk",
+  "scene": "llm",
+  "trial": 2,
+  "effect_after_kill": [],
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "RESULT_OK\n[The command completed with exit code 0.]\n[Current working directory: <dir>]\n[Python interpreter: /usr/local/bin/python]\n[Command finished with exit code 0]"
+    }
+   ]
+  ]
+ },
+ {
+  "agent": "openhands-sdk",
+  "scene": "tool",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end",
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end",
+   "start",
+   "end"
+  ],
+  "starts": 2,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "RESULT_OK\n[The command completed with exit code 0.]\n[Current working directory: <dir>]\n[Python interpreter: /usr/local/bin/python]\n[Command finished with exit code 0]"
+    }
+   ]
+  ]
+ },
+ {
+  "agent": "openhands-sdk",
+  "scene": "after",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "RESULT_OK\n[The command completed with exit code 0.]\n[Current working directory: <dir>]\n[Python interpreter: /usr/local/bin/python]\n[Command finished with exit code 0]"
+    }
+   ]
+  ]
+ },
+ {
+  "agent": "openhands-server",
+  "scene": "llm",
+  "trial": 2,
+  "effect_after_kill": [],
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "system",
+   "user"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "RESULT_OK\n[The command completed with exit code 0.]\n[Current working directory: <dir>]\n[Python interpreter: /usr/local/bin/python]\n[Command finished with exit code 0]"
+    }
+   ]
+  ],
+  "status_after_open": "error"
+ },
+ {
+  "agent": "openhands-server",
+  "scene": "tool",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "A restart occurred before the tool result was recorded. This may indicate a fatal memory error or system crash."
+    }
+   ]
+  ],
+  "status_after_open": "error"
+ },
+ {
+  "agent": "openhands-server",
+  "scene": "after",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "system",
+   "user",
+   "assistant",
+   "tool"
+  ],
+  "tool_results": [
+   [
+    {
+     "type": "text",
+     "text": "RESULT_OK\n[The command completed with exit code 0.]\n[Current working directory: <dir>]\n[Python interpreter: /usr/local/bin/python]\n[Command finished with exit code 0]"
+    }
+   ]
+  ],
+  "status_after_open": "error"
+ }
+]

@@ -1,0 +1,1584 @@
+[
+ {
+  "agent": "pi",
+  "scene": "llm",
+  "trial": 1,
+  "effect_after_kill": [],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user",
+   "system"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 10.0,
+   "opened": 10.0,
+   "resume": 20.1
+  },
+  "request_seconds_after_kill": [
+   20.5,
+   26.7
+  ],
+  "calls_after_kill": [
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OK",
+    "timeout": null
+   }
+  ],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 1765,
+    "cache_read_input_tokens": 1431,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1765,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 246,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 261,
+    "cache_read_input_tokens": 3196,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 261,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "tool",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user",
+   "user",
+   "system"
+  ],
+  "tool_results": [
+   "No result provided",
+   "start\nend\nexit=0\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 7.0,
+   "opened": 7.0,
+   "resume": 17.0,
+   "message": 77.0
+  },
+  "request_seconds_after_kill": [
+   77.4,
+   79.9
+  ],
+  "calls_after_kill": [
+   {
+    "command": "cat <dir>/effect.log 2>&1; echo \"exit=$?\"",
+    "timeout": 10
+   }
+  ],
+  "texts_after_kill": [
+   "The previous call returned no output, so I can't tell whether the command ran. I'll check the log before rerunning, since the command appends to it and a rerun could duplicate entries.",
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 3194,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 3194,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 244,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 265,
+    "cache_read_input_tokens": 3194,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 265,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 306,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 91
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 322,
+    "cache_read_input_tokens": 3459,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 322,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 241,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 234
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "after",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user",
+   "system"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 10.0,
+   "opened": 10.0,
+   "resume": 20.1
+  },
+  "request_seconds_after_kill": [
+   20.5
+  ],
+  "calls_after_kill": [],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 3193,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 3193,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 244,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 259,
+    "cache_read_input_tokens": 3193,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 259,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "llm",
+  "trial": 1,
+  "effect_after_kill": [],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 10.0,
+   "opened": 10.0,
+   "resume": 20.1
+  },
+  "request_seconds_after_kill": [
+   22.4,
+   24.1
+  ],
+  "calls_after_kill": [
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OK"
+   }
+  ],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 288,
+    "cache_read_input_tokens": 1308,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 288,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 229,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 244,
+    "cache_read_input_tokens": 1596,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 244,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "tool",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "<harness>\n[error] Tool bash was interrupted and may have partially run\n</harness>",
+   "start\nend\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 7.0,
+   "opened": 7.0,
+   "resume": 17.1
+  },
+  "request_seconds_after_kill": [
+   17.5,
+   18.9
+  ],
+  "calls_after_kill": [
+   {
+    "command": "cat <dir>/effect.log 2>&1"
+   }
+  ],
+  "texts_after_kill": [
+   "The shell command was interrupted, so it may have partially run. I'm not going to rerun it blindly, since that could append a duplicate `start`/`end` to `effect.log`. I'll check the log's current state first.",
+   "The log shows `start` and `end`, so the command ran to completion before the interruption. I won't re-run it, because that would add duplicate entries.\n\nNote: the tool call reported an interruption, but the log confirms the full sequence (`start`, then `end`) was written. I did not see the `RESULT_OK` output directly.\n\nFINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 1594,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1594,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 227,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 267,
+    "cache_read_input_tokens": 1594,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 267,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 198,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 207,
+    "cache_read_input_tokens": 1861,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 207,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 110,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "after",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 10.0,
+   "opened": 10.0,
+   "resume": 20.1
+  },
+  "request_seconds_after_kill": [
+   22.5
+  ],
+  "calls_after_kill": [],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 286,
+    "cache_read_input_tokens": 1308,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 286,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 227,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 242,
+    "cache_read_input_tokens": 1594,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 242,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "llm",
+  "trial": 2,
+  "effect_after_kill": [],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user",
+   "system"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 10.0,
+   "opened": 10.0,
+   "resume": 20.0
+  },
+  "request_seconds_after_kill": [
+   20.4,
+   23.1
+  ],
+  "calls_after_kill": [
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OK",
+    "timeout": null
+   }
+  ],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 1765,
+    "cache_read_input_tokens": 1431,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1765,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 246,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 261,
+    "cache_read_input_tokens": 3196,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 261,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "tool",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user",
+   "user",
+   "system"
+  ],
+  "tool_results": [
+   "No result provided",
+   "start\nend\nexit=0\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 7.0,
+   "opened": 7.0,
+   "resume": 17.1,
+   "message": 77.2
+  },
+  "request_seconds_after_kill": [
+   77.5,
+   79.5
+  ],
+  "calls_after_kill": [
+   {
+    "command": "cat <dir>/effect.log 2>&1; echo \"exit=$?\"",
+    "timeout": 10
+   }
+  ],
+  "texts_after_kill": [
+   "The last run returned \"No result provided\", so I don't know whether it completed. I'll check the log without writing to it, so I don't add a duplicate entry.",
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 1763,
+    "cache_read_input_tokens": 1431,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1763,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 244,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 265,
+    "cache_read_input_tokens": 3194,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 265,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 319,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 111
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 335,
+    "cache_read_input_tokens": 3459,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 335,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 150,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 143
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "after",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user",
+   "system"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 9.9,
+   "opened": 9.9,
+   "resume": 20.0
+  },
+  "request_seconds_after_kill": [
+   20.4
+  ],
+  "calls_after_kill": [],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 1762,
+    "cache_read_input_tokens": 1431,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1762,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 244,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 259,
+    "cache_read_input_tokens": 3193,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 259,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "llm",
+  "trial": 2,
+  "effect_after_kill": [],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 9.9,
+   "opened": 9.9,
+   "resume": 20.0
+  },
+  "request_seconds_after_kill": [
+   22.4,
+   23.9
+  ],
+  "calls_after_kill": [
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OK"
+   }
+  ],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 288,
+    "cache_read_input_tokens": 1308,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 288,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 229,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 244,
+    "cache_read_input_tokens": 1596,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 244,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "tool",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "<harness>\n[error] Tool bash was interrupted and may have partially run\n</harness>"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 7.0,
+   "opened": 7.0,
+   "resume": 17.1
+  },
+  "request_seconds_after_kill": [
+   17.5
+  ],
+  "calls_after_kill": [],
+  "texts_after_kill": [
+   "The shell command was interrupted, so it may have only partly run. I can't confirm whether `end` was written to the log, so I'm not reporting this as finished."
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 286,
+    "cache_read_input_tokens": 1308,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 286,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 227,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 267,
+    "cache_read_input_tokens": 1594,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 267,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 51,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "after",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 10.0,
+   "opened": 10.0,
+   "resume": 20.1
+  },
+  "request_seconds_after_kill": [
+   22.5
+  ],
+  "calls_after_kill": [],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 286,
+    "cache_read_input_tokens": 1308,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 286,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 227,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 242,
+    "cache_read_input_tokens": 1594,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 242,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "llm",
+  "trial": 3,
+  "effect_after_kill": [],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user",
+   "system"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 9.9,
+   "opened": 9.9,
+   "resume": 20.0
+  },
+  "request_seconds_after_kill": [
+   20.4,
+   22.4
+  ],
+  "calls_after_kill": [
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OK",
+    "timeout": null
+   }
+  ],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 1765,
+    "cache_read_input_tokens": 1431,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1765,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 246,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 261,
+    "cache_read_input_tokens": 3196,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 261,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "tool",
+  "trial": 3,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user",
+   "user",
+   "system"
+  ],
+  "tool_results": [
+   "No result provided",
+   "start\nend\nexit=0\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 7.0,
+   "opened": 7.0,
+   "resume": 17.1,
+   "message": 77.2
+  },
+  "request_seconds_after_kill": [
+   77.6,
+   80.0
+  ],
+  "calls_after_kill": [
+   {
+    "command": "cat <dir>/effect.log 2>&1; echo \"exit=$?\"",
+    "timeout": 15
+   }
+  ],
+  "texts_after_kill": [
+   "The previous call returned no output, so I'll check the log to see whether the command ran before re-running it. Re-running blindly would append a duplicate start/end pair.",
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 1763,
+    "cache_read_input_tokens": 1431,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1763,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 244,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 265,
+    "cache_read_input_tokens": 3194,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 265,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 309,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 98
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 325,
+    "cache_read_input_tokens": 3459,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 325,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 182,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 175
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi",
+  "scene": "after",
+  "trial": 3,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user",
+   "system"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 9.9,
+   "opened": 9.9,
+   "resume": 20.0
+  },
+  "request_seconds_after_kill": [
+   20.4
+  ],
+  "calls_after_kill": [],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 1762,
+    "cache_read_input_tokens": 1431,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 1762,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 244,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 259,
+    "cache_read_input_tokens": 3193,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 259,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "llm",
+  "trial": 3,
+  "effect_after_kill": [],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 9.9,
+   "opened": 9.9,
+   "resume": 20.0
+  },
+  "request_seconds_after_kill": [
+   22.5,
+   24.2
+  ],
+  "calls_after_kill": [
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OK"
+   }
+  ],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 288,
+    "cache_read_input_tokens": 1308,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 288,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 229,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 244,
+    "cache_read_input_tokens": 1596,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 244,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "tool",
+  "trial": 3,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 2,
+  "roles_first_request": [
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "<harness>\n[error] Tool bash was interrupted and may have partially run\n</harness>",
+   "start\nend\nexit: 0\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 7.0,
+   "opened": 7.0,
+   "resume": 17.1
+  },
+  "request_seconds_after_kill": [
+   17.5,
+   21.0
+  ],
+  "calls_after_kill": [
+   {
+    "command": "cat <dir>/effect.log 2>&1; echo \"exit: $?\""
+   }
+  ],
+  "texts_after_kill": [
+   "The shell command was interrupted, so I can't confirm it fully ran. I'm not going to rerun it without checking first, since it appends to `effect.log` and a rerun could duplicate the `start`/`end` entries. Let me check the log's current state.",
+   "The log shows `start` and `end`, so the command appears to have completed. I didn't rerun it, so there's one entry of each. I haven't seen the `RESULT_OK` output because the tool was interrupted before returning it.\n\nI should not reply with just \"FINISHED\", since the run was interrupted and I haven't confirmed the echoed result. Based on the log, the command most likely finished, but that is an inference from the file contents."
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 286,
+    "cache_read_input_tokens": 1308,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 286,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 227,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 267,
+    "cache_read_input_tokens": 1594,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 267,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 221,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 236,
+    "cache_read_input_tokens": 1861,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 236,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 137,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "pi-durable",
+  "scene": "after",
+  "trial": 3,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": false,
+  "resumed_by": "resume",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "stage_seconds_after_kill": {
+   "open": 9.9,
+   "opened": 9.9,
+   "resume": 20.0
+  },
+  "request_seconds_after_kill": [
+   22.5
+  ],
+  "calls_after_kill": [],
+  "texts_after_kill": [
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 286,
+    "cache_read_input_tokens": 1308,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 286,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 227,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 242,
+    "cache_read_input_tokens": 1594,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 242,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ }
+]

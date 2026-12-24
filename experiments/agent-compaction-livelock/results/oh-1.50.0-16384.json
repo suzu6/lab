@@ -1,0 +1,30 @@
+{
+ "version": "1.50.0",
+ "window": 16384,
+ "chars": [
+  14000,
+  14000,
+  14000,
+  14000
+ ],
+ "summary": 1600,
+ "end": "exit 0",
+ "sec": 11.9,
+ "requests": 12,
+ "summaries": 3,
+ "reads": 9,
+ "repeats": 6,
+ "writes": 0,
+ "overflow": 0,
+ "final": 0,
+ "prompt_tokens": 100324,
+ "max_main": 15602,
+ "written": false,
+ "outcome": "loop",
+ "log": [
+  "STATUS ConversationExecutionStatus.STUCK",
+  "EVENTS {'SystemPromptEvent': 1, 'MessageEvent': 1, 'ActionEvent': 9, 'ObservationEvent': 9, 'Condensation': 3}",
+  "LAST ActionEvent ActionEvent (agent)",
+  "LAST ObservationEvent ObservationEvent (environment)"
+ ]
+}

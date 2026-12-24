@@ -1,0 +1,12 @@
+{
+  "name": "agent-kill9-resume",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@earendil-works/chord": "1.11.0",
+    "@earendil-works/pi-ai": "1.11.0",
+    "@earendil-works/pi-coding-agent": "1.11.0",
+    "@earendil-works/pi-durable": "1.11.0",
+    "@opencode/cli": "2.6.7"
+  }
+}
