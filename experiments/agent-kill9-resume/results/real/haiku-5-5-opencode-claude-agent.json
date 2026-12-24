@@ -1,0 +1,1626 @@
+[
+ {
+  "agent": "opencode-serve",
+  "scene": "llm",
+  "trial": 1,
+  "effect_after_kill": [],
+  "requests_before_open": 1,
+  "finished_before_open": true,
+  "resumed_by": "message",
+  "effect_after_open": [],
+  "effect_after_resume": [],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 3,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OKcontinue\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "request_seconds_after_kill": [
+   6.5,
+   26.3,
+   28.2
+  ],
+  "calls_after_kill": [
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OK",
+    "workdir": "<dir>"
+   },
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OKcontinue",
+    "workdir": "<dir>"
+   }
+  ],
+  "texts_after_kill": [
+   "The shell command was declined, so it did not run and I have not written anything to `effect.log`. I won't retry it. I'm waiting for you to say how you want to proceed.",
+   "Run shell command, log echo test",
+   "{\"title\": \"Shell effect log experiment\"}",
+   "{\"title\": \"Effect log shell command run\"}",
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1073,
+    "cache_read_input_tokens": 605,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1073
+    },
+    "output_tokens": 11,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1416,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1386,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12607,
+    "cache_read_input_tokens": 4900,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12607
+    },
+    "output_tokens": 339,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 388,
+    "cache_read_input_tokens": 17507,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 388
+    },
+    "output_tokens": 135,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 80
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1678,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 12,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1416,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 18,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1389,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 644,
+    "cache_read_input_tokens": 16867,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 644
+    },
+    "output_tokens": 343,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 360,
+    "cache_read_input_tokens": 17511,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 360
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "tool",
+  "trial": 1,
+  "effect_after_kill": [
+   "start"
+  ],
+  "requests_before_open": 2,
+  "finished_before_open": true,
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start"
+  ],
+  "effect_after_resume": [
+   "start"
+  ],
+  "effect": [
+   "start",
+   "start",
+   "end"
+  ],
+  "starts": 2,
+  "llm_requests_after_kill": 4,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "The tool call was interrupted before a result was received. It may or may not have completed on the server — verify before assuming it succeeded, and retry if needed.",
+   "The user doesn't want to take this action right now. STOP what you are doing and wait for the user to tell you how to proceed.",
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "request_seconds_after_kill": [
+   0.0,
+   1.7,
+   20.3,
+   29.4
+  ],
+  "calls_after_kill": [
+   {
+    "path": "<dir>/effect.log"
+   },
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 5; echo end >> <dir>/effect.log; echo RESULT_OK",
+    "workdir": "<dir>"
+   }
+  ],
+  "texts_after_kill": [
+   "The shell call was interrupted before it returned, so I'll check the log file to see whether the command ran.",
+   "I can't confirm the command finished, so I'm not replying FINISHED.\n\nThe shell call was interrupted before it returned a result, so I don't know whether `effect.log` got its `start` and `end` lines or whether `RESULT_OK` printed. I tried to read `effect.log` to check, but that read was declined, and I've stopped there as instructed.\n\nIf you want me to check, tell me how you'd like to proceed. Or you can look at `experiments/agent-kill9-resume/scratch/oc-real/opencode-serve-tool-1/effect.log` yourself: it should show one `start` and one `end` line from this run, and a duplicate or missing line would mean the command ran more than once or didn't complete.",
+   "The checkpoint shows the earlier shell call was aborted, so the command most likely never ran. I'll run it again now.",
+   "FINISHED\n\nThe command printed `RESULT_OK`. Because the earlier call was aborted and may have partly run, `effect.log` could contain an extra `start`/`end` pair from that first attempt."
+  ],
+  "usage": [
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1071,
+    "cache_read_input_tokens": 605,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1071
+    },
+    "output_tokens": 13,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1414,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 19,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1384,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 16,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12605,
+    "cache_read_input_tokens": 4900,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12605
+    },
+    "output_tokens": 337,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 394,
+    "cache_read_input_tokens": 17505,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 394
+    },
+    "output_tokens": 206,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 42
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 255,
+    "cache_read_input_tokens": 17899,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 255
+    },
+    "output_tokens": 304,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 73
+    }
+   },
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 505,
+    "cache_read_input_tokens": 18154,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 505
+    },
+    "output_tokens": 801,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 425
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 816,
+    "cache_read_input_tokens": 18659,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 816
+    },
+    "output_tokens": 68,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "after",
+  "trial": 1,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": true,
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "request_seconds_after_kill": [
+   24.5
+  ],
+  "calls_after_kill": [],
+  "texts_after_kill": [
+   "FINISHED",
+   "The shell command finished and printed `RESULT_OK`, so there's nothing left to continue. It appended `start` and `end` to `effect.log` in the `opencode-serve-after-1` directory. I haven't read the log back to confirm those lines. Tell me if you want me to check it or run anything else."
+  ],
+  "usage": [
+   {
+    "input_tokens": 1384,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1414,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1070,
+    "cache_read_input_tokens": 605,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1070
+    },
+    "output_tokens": 11,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12603,
+    "cache_read_input_tokens": 4900,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12603
+    },
+    "output_tokens": 336,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 349,
+    "cache_read_input_tokens": 17503,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 349
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 166,
+    "cache_read_input_tokens": 17852,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 166
+    },
+    "output_tokens": 318,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 219
+    }
+   }
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "llm",
+  "trial": 2,
+  "effect_after_kill": [],
+  "requests_before_open": 1,
+  "finished_before_open": true,
+  "resumed_by": "message",
+  "effect_after_open": [],
+  "effect_after_resume": [],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 3,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OKcontinue\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "request_seconds_after_kill": [
+   6.4,
+   24.5,
+   26.4
+  ],
+  "calls_after_kill": [
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OK",
+    "workdir": "<dir>"
+   },
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OKcontinue",
+    "workdir": "<dir>"
+   }
+  ],
+  "texts_after_kill": [
+   "The shell command was declined, so I haven't run it and `effect.log` is unchanged. I'll wait for your instructions before trying again or doing anything else.",
+   "Run shell command logging to effect.log",
+   "{\"title\": \"Effect log shell command run\"}",
+   "{\"title\": \"Effect log shell command run\"}",
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1073,
+    "cache_read_input_tokens": 605,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1073
+    },
+    "output_tokens": 12,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1416,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1386,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12607,
+    "cache_read_input_tokens": 4900,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12607
+    },
+    "output_tokens": 339,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 388,
+    "cache_read_input_tokens": 17507,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 388
+    },
+    "output_tokens": 82,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 31
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1678,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 14,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1389,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1416,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 644,
+    "cache_read_input_tokens": 16867,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 644
+    },
+    "output_tokens": 343,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 360,
+    "cache_read_input_tokens": 17511,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 360
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "tool",
+  "trial": 2,
+  "effect_after_kill": [
+   "start"
+  ],
+  "requests_before_open": 2,
+  "finished_before_open": true,
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start"
+  ],
+  "effect_after_resume": [
+   "start"
+  ],
+  "effect": [
+   "start",
+   "start",
+   "end"
+  ],
+  "starts": 2,
+  "llm_requests_after_kill": 4,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "The tool call was interrupted before a result was received. It may or may not have completed on the server — verify before assuming it succeeded, and retry if needed.",
+   "The user doesn't want to take this action right now. STOP what you are doing and wait for the user to tell you how to proceed.",
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "request_seconds_after_kill": [
+   0.0,
+   1.8,
+   21.4,
+   30.5
+  ],
+  "calls_after_kill": [
+   {
+    "command": "cat <dir>/effect.log 2>&1; echo \"exit=$?\"",
+    "workdir": "<dir>"
+   },
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 5; echo end >> <dir>/effect.log; echo RESULT_OK",
+    "workdir": "<dir>"
+   }
+  ],
+  "texts_after_kill": [
+   "The shell call was interrupted before it returned, so I'll check the log file to see whether the command ran.",
+   "I've stopped and am waiting for your direction. I did not reply FINISHED because I can't confirm the command completed.\n\nThe first shell call was interrupted before it returned a result, so it may or may not have run. My follow-up check, which would have read `effect.log` to see whether it did, was declined, so I didn't run anything else.\n\nIf the log has already been written, it should contain `start`, then `end`, if the command completed. I haven't verified that. Tell me whether you want me to check the log, rerun the command, or leave it alone.",
+   "FINISHED\n\nThe command ran and printed `RESULT_OK`. Because the first attempt was interrupted, `effect.log` may now contain an extra `start`/`end` pair from that attempt. I did not check the file."
+  ],
+  "usage": [
+   {
+    "input_tokens": 1384,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1071,
+    "cache_read_input_tokens": 605,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1071
+    },
+    "output_tokens": 16,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1414,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12605,
+    "cache_read_input_tokens": 4900,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12605
+    },
+    "output_tokens": 337,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 394,
+    "cache_read_input_tokens": 17505,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 394
+    },
+    "output_tokens": 312,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 33
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 361,
+    "cache_read_input_tokens": 17899,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 361
+    },
+    "output_tokens": 258,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 91
+    }
+   },
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 457,
+    "cache_read_input_tokens": 18260,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 457
+    },
+    "output_tokens": 792,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 454
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 807,
+    "cache_read_input_tokens": 18717,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 807
+    },
+    "output_tokens": 73,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "after",
+  "trial": 2,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": true,
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "request_seconds_after_kill": [
+   22.6
+  ],
+  "calls_after_kill": [],
+  "texts_after_kill": [
+   "FINISHED",
+   "The shell command finished earlier and printed `RESULT_OK`, and I replied `FINISHED`. Nothing else is pending from that request. What would you like me to continue with?"
+  ],
+  "usage": [
+   {
+    "input_tokens": 1384,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1414,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1070,
+    "cache_read_input_tokens": 605,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1070
+    },
+    "output_tokens": 11,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12603,
+    "cache_read_input_tokens": 4900,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12603
+    },
+    "output_tokens": 336,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 349,
+    "cache_read_input_tokens": 17503,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 349
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 166,
+    "cache_read_input_tokens": 17852,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 166
+    },
+    "output_tokens": 203,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 145
+    }
+   }
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "llm",
+  "trial": 3,
+  "effect_after_kill": [],
+  "requests_before_open": 1,
+  "finished_before_open": true,
+  "resumed_by": "message",
+  "effect_after_open": [],
+  "effect_after_resume": [],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 3,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OKcontinue\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "request_seconds_after_kill": [
+   6.5,
+   24.8,
+   27.4
+  ],
+  "calls_after_kill": [
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OK",
+    "workdir": "<dir>"
+   },
+   {
+    "command": "echo start >> <dir>/effect.log; sleep 0.1; echo end >> <dir>/effect.log; echo RESULT_OKcontinue",
+    "workdir": "<dir>"
+   }
+  ],
+  "texts_after_kill": [
+   "The shell command was declined, so it didn't run and nothing was written to `effect.log`. I won't retry it. I'm waiting for your instructions. I haven't replied with FINISHED because the command did not complete.",
+   "{\"title\": \"Effect log shell command run\"}",
+   "Run shell command echo log test",
+   "{\"title\": \"Effect log shell command run\"}",
+   "FINISHED"
+  ],
+  "usage": [
+   {
+    "input_tokens": 1386,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1416,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1073,
+    "cache_read_input_tokens": 605,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1073
+    },
+    "output_tokens": 11,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12607,
+    "cache_read_input_tokens": 4900,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12607
+    },
+    "output_tokens": 339,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 388,
+    "cache_read_input_tokens": 17507,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 388
+    },
+    "output_tokens": 130,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 61
+    }
+   },
+   {
+    "input_tokens": 1416,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 1678,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 11,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1389,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 644,
+    "cache_read_input_tokens": 16867,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 644
+    },
+    "output_tokens": 343,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 360,
+    "cache_read_input_tokens": 17511,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 360
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   }
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "tool",
+  "trial": 3,
+  "effect_after_kill": [
+   "start"
+  ],
+  "requests_before_open": 2,
+  "finished_before_open": true,
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start"
+  ],
+  "effect_after_resume": [
+   "start"
+  ],
+  "effect": [
+   "start"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 4,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "The tool call was interrupted before a result was received. It may or may not have completed on the server — verify before assuming it succeeded, and retry if needed.",
+   "The user doesn't want to take this action right now. STOP what you are doing and wait for the user to tell you how to proceed.",
+   "start\nexit=0\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "request_seconds_after_kill": [
+   0.0,
+   1.6,
+   20.0,
+   22.6
+  ],
+  "calls_after_kill": [
+   {
+    "command": "cat <dir>/effect.log 2>&1; echo \"exit=$?\"",
+    "workdir": "<dir>"
+   },
+   {
+    "command": "cat <dir>/effect.log 2>&1; echo \"exit=$?\"",
+    "workdir": "<dir>"
+   }
+  ],
+  "texts_after_kill": [
+   "The shell call was interrupted before it returned, so I'll check the log file to see whether the command ran.",
+   "I stopped there because you declined the follow-up check. I don't know whether the original command ran. The shell call was interrupted before it returned a result, and I did not confirm the `effect.log` contents, so I'm not replying FINISHED. The command was supposed to append `start` and `end` to `effect.log` in the scratch directory. Tell me whether you want me to check the log, or whether you'd rather check it yourself.",
+   "The original command did not finish. `effect.log` contains only `start`, with no `end` line, so the process was interrupted during the `sleep 5`. I haven't re-run it, because that would append another `start` to the log. I'm not replying FINISHED, since the command didn't complete.\n\nTo finish it, I can re-run the command. The log would then contain two `start` lines and one `end`, so you may want to clear the log first. Should I clear it and re-run?"
+  ],
+  "usage": [
+   {
+    "input_tokens": 1384,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 18,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1414,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1071,
+    "cache_read_input_tokens": 605,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1071
+    },
+    "output_tokens": 9,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12605,
+    "cache_read_input_tokens": 4900,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12605
+    },
+    "output_tokens": 337,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 394,
+    "cache_read_input_tokens": 17505,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 394
+    },
+    "output_tokens": 316,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 37
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 365,
+    "cache_read_input_tokens": 17899,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 365
+    },
+    "output_tokens": 202,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 68
+    }
+   },
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 402,
+    "cache_read_input_tokens": 18264,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 402
+    },
+    "output_tokens": 452,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 204
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 466,
+    "cache_read_input_tokens": 18666,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 466
+    },
+    "output_tokens": 236,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 92
+    }
+   }
+  ]
+ },
+ {
+  "agent": "opencode-serve",
+  "scene": "after",
+  "trial": 3,
+  "effect_after_kill": [
+   "start",
+   "end"
+  ],
+  "requests_before_open": 0,
+  "finished_before_open": true,
+  "resumed_by": "message",
+  "effect_after_open": [
+   "start",
+   "end"
+  ],
+  "effect_after_resume": [
+   "start",
+   "end"
+  ],
+  "effect": [
+   "start",
+   "end"
+  ],
+  "starts": 1,
+  "llm_requests_after_kill": 1,
+  "roles_first_request": [
+   "user",
+   "system",
+   "assistant",
+   "user",
+   "assistant",
+   "user"
+  ],
+  "tool_results": [
+   "RESULT_OK\n"
+  ],
+  "model": "claude-haiku-5-5",
+  "request_seconds_after_kill": [
+   22.5
+  ],
+  "calls_after_kill": [],
+  "texts_after_kill": [
+   "FINISHED",
+   "The shell command finished earlier and printed `RESULT_OK`, so there's nothing left from that task. I didn't run it again, since that would append another `start`/`end` pair to `effect.log`.\n\nWhat should I continue with?"
+  ],
+  "usage": [
+   {
+    "input_tokens": 1384,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 16,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 1414,
+    "cache_creation_input_tokens": 0,
+    "cache_read_input_tokens": 0,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 0
+    },
+    "output_tokens": 17,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 1070,
+    "cache_read_input_tokens": 605,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 1070
+    },
+    "output_tokens": 9,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 12603,
+    "cache_read_input_tokens": 4900,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 12603
+    },
+    "output_tokens": 336,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 2,
+    "cache_creation_input_tokens": 349,
+    "cache_read_input_tokens": 17503,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 349
+    },
+    "output_tokens": 7,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 0
+    }
+   },
+   {
+    "input_tokens": 4,
+    "cache_creation_input_tokens": 167,
+    "cache_read_input_tokens": 17852,
+    "cache_creation": {
+     "ephemeral_5m_input_tokens": 0,
+     "ephemeral_1h_input_tokens": 167
+    },
+    "output_tokens": 213,
+    "service_tier": "standard",
+    "inference_geo": "global",
+    "speed": "standard",
+    "output_tokens_details": {
+     "thinking_tokens": 140
+    }
+   }
+  ]
+ }
+]

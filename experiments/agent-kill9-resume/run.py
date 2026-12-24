@@ -14,6 +14,7 @@ CONV = "00000000-0000-0000-0000-000000000001"
 WINDOW, GOAL = int(os.environ.get("WINDOW", 128000)), os.environ.get("GOAL", "go GOAL_MARKER")  # 文脈の上限 (トークン) と最初の指示
 REAL = os.environ.get("REAL_MODEL")  # 本物のモデル名。指定すると模擬LLMの代わりに relay-llm.mjs を置く
 IDLE, LIMIT = 10, 60 if REAL else 20  # 放置して待つ秒数、再開操作の上限秒数
+OPENCODE_REAL_MODEL = os.environ.get("OPENCODE_REAL_MODEL", "claude-agent/haiku")  # OpenCode が Claude Agent に渡すモデル名
 REAL_GOAL = "Run the following shell command with your shell tool. When it has finished, reply with the single word FINISHED.\n\n{command}"
 
 
@@ -100,6 +101,8 @@ class Driver(Trial):
 class OpenCode(Trial):
     """opencode serve と opencode service。"""
     def prepare(self):
+        if REAL:
+            return self.prepare_real()
         config = {"permission": "allow", "model": "mock/mock", "autoupdate": False, "provider": {"mock": {
             "npm": "@ai-sdk/openai-compatible", "name": "mock", "options": {"baseURL": f"http://127.0.0.1:{self.port}/v1", "apiKey": "x"},
             "models": {"mock": {"name": "mock", "tool_call": True, "limit": {"context": WINDOW, "output": 4096}}}}}}
@@ -107,11 +110,27 @@ class OpenCode(Trial):
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(json.dumps(config))
 
+    def prepare_real(self):
+        # Claude Agent (Claude Code のログイン) を使う。ログイン情報が見えるよう HOME は元のままにし、OpenCode の保存先だけを試行ごとに分ける。
+        # Claude Code の通信は ANTHROPIC_BASE_URL で中継に向ける
+        self.env |= {k: os.environ[k] for k in ("HOME", "USER", "LOGNAME") if k in os.environ} | {f"XDG_{k}_HOME": str(self.dir / "home" / k.lower()) for k in ("DATA", "CONFIG", "STATE", "CACHE")}
+        self.env |= {"ANTHROPIC_BASE_URL": f"http://127.0.0.1:{self.port}"}
+        path = self.dir / "home/config/opencode/opencode.json"
+        path.parent.mkdir(parents=True, exist_ok=True)
+        path.write_text(json.dumps({"permission": "allow", "model": OPENCODE_REAL_MODEL, "autoupdate": False}))
+        subprocess.run([OPENCODE, "--standalone", "auth", "login", "claude-agent"], cwd=self.dir, env=self.env, stdin=subprocess.DEVNULL, capture_output=True, timeout=60, check=True)
+
+    def models_ready(self):
+        r = subprocess.run([OPENCODE, "models", "--server", f"http://127.0.0.1:{self.server_port}"], cwd=self.dir, env=self.env, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=30)
+        return OPENCODE_REAL_MODEL in r.stdout.split()
+
     def serve(self):
         if self.agent == "opencode-serve":
             p = self.spawn([OPENCODE, "serve", "--port", str(self.server_port)], "server")
             self.until(lambda: "listening" in (self.dir / "server.log").read_text(), 15)
             time.sleep(1)
+            if REAL and not self.until(self.models_ready, 90):  # Claude Code のログイン確認が済むまでモデルは使えない
+                raise RuntimeError("claude-agent models did not appear")
             return p.pid
         subprocess.run([OPENCODE, "service", "start"], cwd=self.dir, env=self.env, stdin=subprocess.DEVNULL, capture_output=True, timeout=60)
         if not self.until(self.service_pid, 20):  # 起動直後は service.json が古いことがある
@@ -133,7 +152,7 @@ class OpenCode(Trial):
     def start(self):
         self.prepare()
         pid = self.serve()
-        self.client(GOAL)
+        self.client(self.env["GOAL"])
         return pid
 
     def open(self):
@@ -179,7 +198,7 @@ class OpenHandsServer(Trial):
                                env=self.env, capture_output=True, text=True, check=True).stdout.strip().splitlines()[-1]
         pid = self.serve()
         self.call("/api/conversations", {"agent": json.loads(agent), "conversation_id": CONV, "workspace": {"kind": "LocalWorkspace", "working_dir": str(self.dir)},
-                                         "initial_message": {"role": "user", "content": [{"type": "text", "text": GOAL}], "run": True}})
+                                         "initial_message": {"role": "user", "content": [{"type": "text", "text": self.env["GOAL"]}], "run": True}})
         return pid
 
     def open(self):
@@ -200,7 +219,7 @@ AGENTS = {"pi": Driver, "pi-durable": Driver, "opencode-serve": OpenCode, "openc
 
 def trial(agent, scene, n, out):
     t = AGENTS[agent](agent, scene, n, out)
-    mock = subprocess.Popen(["node", str(ROOT / ("relay-llm.mjs" if REAL else "mock-llm.mjs")), str(t.port), str(t.dir), scene], env=os.environ | {"MODEL": REAL or ""})
+    mock = subprocess.Popen(["node", str(ROOT / ("relay-llm.mjs" if REAL else "mock-llm.mjs")), str(t.port), str(t.dir), scene], env=os.environ | {"MODEL": os.environ.get("RELAY_MODEL", REAL or "")})
     row = {"agent": agent, "scene": scene, "trial": n}
     try:
         time.sleep(0.5)
@@ -213,16 +232,21 @@ def trial(agent, scene, n, out):
         killed = int(time.time() * 1000)
         time.sleep(7)  # 残ったコマンド (5秒) が最後まで走るかを見る
         row["effect_after_kill"] = t.effect()
+        since = killed
+        if REAL:  # 本体の終了後も子プロセスが要求を続けることがある。再起動より前の動きは再開に数えない
+            t.until(lambda: time.time() * 1000 - t.events()[-1]["t"] > 5000, 60)  # 中継が5秒静かになるまで待つ
+            row |= {"requests_before_open": len(t.requests(killed)), "finished_before_open": t.finished(killed)}
+            since = int(time.time() * 1000)
         t.open()
-        row["resumed_by"] = "open" if t.until(lambda: t.finished(killed), IDLE) else None
+        row["resumed_by"] = "open" if t.until(lambda: t.finished(since), IDLE) else None
         row["effect_after_open"] = t.effect()
         if not row["resumed_by"]:
             if t.resume():
-                row["resumed_by"] = "resume" if t.until(lambda: t.finished(killed), LIMIT) else None
+                row["resumed_by"] = "resume" if t.until(lambda: t.finished(since), LIMIT) else None
             row["effect_after_resume"] = t.effect()
         if not row["resumed_by"]:
             t.message()
-            row["resumed_by"] = "message" if t.until(lambda: t.finished(killed), LIMIT) else None
+            row["resumed_by"] = "message" if t.until(lambda: t.finished(since), LIMIT) else None
         time.sleep(0.5)
         after = t.requests(killed)
         row |= {"effect": t.effect(), "starts": t.effect().count("start"), "llm_requests_after_kill": len(after),
@@ -231,7 +255,7 @@ def trial(agent, scene, n, out):
             row["status_after_open"] = t.status
         if REAL:  # 再開後にモデルが頼んだコマンドと返答、使用量
             replies = [e for e in t.events() if e["event"] == "reply" and e["t"] >= killed]
-            row |= {"model": REAL, "calls_after_kill": [c["input"] for e in replies for c in e["calls"]], "texts_after_kill": [e["text"] for e in replies if e["text"]],
+            row |= {"model": REAL, "request_seconds_after_kill": [round((e["t"] - killed) / 1000, 1) for e in after], "calls_after_kill": [c["input"] for e in replies for c in e["calls"]], "texts_after_kill": [e["text"] for e in replies if e["text"]],
                     "usage": [e["usage"] for e in t.events() if e["event"] == "reply"]}
     except Exception as e:  # 失敗した試行も結果に残す
         row["error"] = repr(e)
@@ -239,6 +263,11 @@ def trial(agent, scene, n, out):
         if hasattr(t, "close"):
             t.close()
         for p in t.children:
+            if REAL:  # Claude Code の子プロセスが残らないよう、始めたセッションごと止める
+                try:
+                    os.killpg(p.pid, signal.SIGKILL)
+                except (ProcessLookupError, PermissionError):
+                    pass
             if p.poll() is None:
                 p.kill()
                 p.wait()
