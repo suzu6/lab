@@ -18,6 +18,12 @@ OPENCODE_REAL_MODEL = os.environ.get("OPENCODE_REAL_MODEL", "claude-agent/haiku"
 REAL_GOAL = "Run the following shell command with your shell tool. When it has finished, reply with the single word FINISHED.\n\n{command}"
 
 
+def descendants(pid):
+    """pid の子孫のプロセス。本体の終了後に残る Claude Code を後始末で止めるために控える。"""
+    found = [int(x) for x in subprocess.run(["pgrep", "-P", str(pid)], capture_output=True, text=True).stdout.split()]
+    return found + [d for child in found for d in descendants(child)]
+
+
 def free_port():
     with socket.socket() as s:
         s.bind(("127.0.0.1", 0))
@@ -57,6 +63,11 @@ class Trial:
 
     def requests(self, since=0):
         return [e for e in self.events() if e["event"] == "request" and e["n"] and e["t"] >= since]
+
+    def quiet(self):
+        events = self.events()
+        done = sum(e["event"] in ("reply", "client-gone", "upstream-error", "relay-error", "capped") for e in events)
+        return done == sum(e["event"] == "request" for e in events) and time.time() * 1000 - events[-1]["t"] > 5000
 
     def finished(self, since):
         return any(e["event"] == "reply" and e["final"] and e["t"] >= since for e in self.events())
@@ -121,7 +132,8 @@ class OpenCode(Trial):
         subprocess.run([OPENCODE, "--standalone", "auth", "login", "claude-agent"], cwd=self.dir, env=self.env, stdin=subprocess.DEVNULL, capture_output=True, timeout=60, check=True)
 
     def models_ready(self):
-        r = subprocess.run([OPENCODE, "models", "--server", f"http://127.0.0.1:{self.server_port}"], cwd=self.dir, env=self.env, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=30)
+        url = ["--server", f"http://127.0.0.1:{self.server_port}"] if self.agent == "opencode-serve" else []
+        r = subprocess.run([OPENCODE, "models", *url], cwd=self.dir, env=self.env, stdin=subprocess.DEVNULL, capture_output=True, text=True, timeout=30)
         return OPENCODE_REAL_MODEL in r.stdout.split()
 
     def serve(self):
@@ -135,11 +147,13 @@ class OpenCode(Trial):
         subprocess.run([OPENCODE, "service", "start"], cwd=self.dir, env=self.env, stdin=subprocess.DEVNULL, capture_output=True, timeout=60)
         if not self.until(self.service_pid, 20):  # 起動直後は service.json が古いことがある
             raise RuntimeError("service did not start")
+        if REAL and not self.until(self.models_ready, 90):
+            raise RuntimeError("claude-agent models did not appear")
         return self.service_pid()
 
     def service_pid(self):
         try:
-            pid = json.loads((self.dir / "home/.local/state/opencode/service.json").read_text())["pid"]
+            pid = json.loads((self.dir / ("home/state" if REAL else "home/.local/state") / "opencode/service.json").read_text())["pid"]
             os.kill(pid, 0)
             return pid
         except (OSError, ValueError):
@@ -165,6 +179,8 @@ class OpenCode(Trial):
         self.client("continue")
 
     def close(self):
+        if REAL and self.agent == "opencode-service":  # Claude Code の子プロセスごと止める
+            subprocess.run([OPENCODE, "service", "stop"], cwd=self.dir, env=self.env, stdin=subprocess.DEVNULL, capture_output=True, timeout=60)
         for pid in (getattr(self, "pid2", None),):
             if pid:
                 try:
@@ -221,6 +237,7 @@ def trial(agent, scene, n, out):
     t = AGENTS[agent](agent, scene, n, out)
     mock = subprocess.Popen(["node", str(ROOT / ("relay-llm.mjs" if REAL else "mock-llm.mjs")), str(t.port), str(t.dir), scene], env=os.environ | {"MODEL": os.environ.get("RELAY_MODEL", REAL or "")})
     row = {"agent": agent, "scene": scene, "trial": n}
+    leftover = []
     try:
         time.sleep(0.5)
         pid = t.start()
@@ -228,23 +245,35 @@ def trial(agent, scene, n, out):
         if not t.until(reached, 40):
             raise RuntimeError("scene not reached")
         time.sleep(1)
+        leftover += descendants(pid) if REAL else []
         os.kill(pid, signal.SIGKILL)
         killed = int(time.time() * 1000)
         time.sleep(7)  # 残ったコマンド (5秒) が最後まで走るかを見る
         row["effect_after_kill"] = t.effect()
         since = killed
         if REAL:  # 本体の終了後も子プロセスが要求を続けることがある。再起動より前の動きは再開に数えない
-            t.until(lambda: time.time() * 1000 - t.events()[-1]["t"] > 5000, 60)  # 中継が5秒静かになるまで待つ
+            t.until(t.quiet, 60)  # 中継に応答待ちの要求がなく、5秒静かになるまで待つ
             row |= {"requests_before_open": len(t.requests(killed)), "finished_before_open": t.finished(killed)}
             since = int(time.time() * 1000)
+        stages = {}  # 各操作を始めた時刻 (kill からの秒)
+
+        def mark(name):
+            stages[name] = round(time.time() - killed / 1000, 1)
+        mark("open")
         t.open()
-        row["resumed_by"] = "open" if t.until(lambda: t.finished(since), IDLE) else None
+        mark("opened")
+        if REAL:  # モデルの応答やコマンドに時間がかかるので、放置での再開は要求が出始めたかで判定し、完了は LIMIT まで待つ
+            row["resumed_by"] = "open" if t.until(lambda: t.requests(since), IDLE) and t.until(lambda: t.finished(since), LIMIT) else None
+        else:
+            row["resumed_by"] = "open" if t.until(lambda: t.finished(since), IDLE) else None
         row["effect_after_open"] = t.effect()
         if not row["resumed_by"]:
+            mark("resume")
             if t.resume():
                 row["resumed_by"] = "resume" if t.until(lambda: t.finished(since), LIMIT) else None
             row["effect_after_resume"] = t.effect()
         if not row["resumed_by"]:
+            mark("message")
             t.message()
             row["resumed_by"] = "message" if t.until(lambda: t.finished(since), LIMIT) else None
         time.sleep(0.5)
@@ -255,13 +284,19 @@ def trial(agent, scene, n, out):
             row["status_after_open"] = t.status
         if REAL:  # 再開後にモデルが頼んだコマンドと返答、使用量
             replies = [e for e in t.events() if e["event"] == "reply" and e["t"] >= killed]
-            row |= {"model": REAL, "request_seconds_after_kill": [round((e["t"] - killed) / 1000, 1) for e in after], "calls_after_kill": [c["input"] for e in replies for c in e["calls"]], "texts_after_kill": [e["text"] for e in replies if e["text"]],
+            row |= {"model": REAL, "stage_seconds_after_kill": stages, "request_seconds_after_kill": [round((e["t"] - killed) / 1000, 1) for e in after], "calls_after_kill": [c["input"] for e in replies for c in e["calls"]], "texts_after_kill": [e["text"] for e in replies if e["text"]],
                     "usage": [e["usage"] for e in t.events() if e["event"] == "reply"]}
     except Exception as e:  # 失敗した試行も結果に残す
         row["error"] = repr(e)
     finally:
+        leftover += descendants(t.pid2) if REAL and getattr(t, "pid2", None) else []
         if hasattr(t, "close"):
             t.close()
+        for pid in leftover:
+            try:
+                os.kill(pid, signal.SIGKILL)
+            except ProcessLookupError:
+                pass
         for p in t.children:
             if REAL:  # Claude Code の子プロセスが残らないよう、始めたセッションごと止める
                 try:
